@@ -1,3 +1,16 @@
+### MixItUp Preview now has native AltStream support
+
+If you don't want to run a preview version, you can still run FoxedItUp and it will work. I will continue to support FIU until the full release of MixItUp, then this project will be discontinued, having served its purpose
+
+To use MixItUp preview:
+
+1. Go to Settings (cog in top right) -> Advanced
+2. Backup your current settings
+3. Enable "Update Preview Program)
+4. Restart MixItUp
+
+Original readme below:
+
 ## Partial MixItUp support for AltStream.online
 
 This is early alpha software. You are on your own, good luck.  
