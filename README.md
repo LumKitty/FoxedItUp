@@ -9,6 +9,8 @@ To use MixItUp preview:
 3. Enable "Update Preview Program)
 4. Restart MixItUp
 
+In the meantime checkout my new integration: [AltStreamDeck](https://github.com/LumKitty/AltStreamDeck)
+
 Original readme below:
 
 ## Partial MixItUp support for AltStream.online
