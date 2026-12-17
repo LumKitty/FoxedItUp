@@ -1,17 +1,20 @@
-### MixItUp Preview now has native AltStream support
+# MixItUp now has native AltStream support
 
-If you don't want to run a preview version, you can still run FoxedItUp and it will work. I will continue to support FIU until the full release of MixItUp, then this project will be discontinued, having served its purpose
+MixItUp 1.9.0 released today, a full release version with native Altstream support.
 
-To use MixItUp preview:
+With this, **FoxedItUp is officially retired**. I will no-longer be developing or supporting it, and would encourage you to migrate over to the official methods.
 
-1. Go to Settings (cog in top right) -> Advanced
-2. Backup your current settings
-3. Enable "Update Preview Program)
-4. Restart MixItUp
+It's been a good couple of months, and I'm really happy that Altstream is now big enough that we're seeing official integrations and not needing workarounds.
 
-In the meantime checkout my new integration: [AltStreamDeck](https://github.com/LumKitty/AltStreamDeck)
+I'd like to thank everybody who used FIU. And especially thanks to Macha for AltstreamLib, Tim@MIU, and - of course - Ashe, Myou and Mara
 
-Original readme below:
+I'll keep the repo up. I think it may serve as a nice reference for doing an MIU integration
+
+Check out my other Altstream integrations: [StreamDeck](https://github.com/LumKitty/AltStreamDeck), [BeatSaberPlus](https://github.com/LumKitty/BSP-AltStream/)
+
+
+
+**Original readme below:**
 
 ## Partial MixItUp support for AltStream.online
 
